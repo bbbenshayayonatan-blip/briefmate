@@ -1,0 +1,15 @@
+{
+  "name": "briefmate",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@briefmate/web",
+    "build:web": "npm run build --workspace=@briefmate/web",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  }
+}
