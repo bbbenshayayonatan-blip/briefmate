@@ -4,4 +4,9 @@ dist
 *.lock
 coverage
 .env
+<<<<<<< HEAD
 .env.local
+=======
+.env.local
+.run
+>>>>>>> origin/feat/frontend-scaffold
